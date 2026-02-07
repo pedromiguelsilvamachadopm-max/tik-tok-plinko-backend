@@ -1,0 +1,16 @@
+{
+  "name": "tik-tok-live-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "tiktok-live-connector": "^2.0.0",
+    "ws": "^8.16.0"
+  }
+}
